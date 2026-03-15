@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    font-family: Bree Serif;
+}
+
+.book-store-home-page-container {
+    background-color: #1b1b1b;
+    padding: 20px;
+}
+
+.popularity-book-main-heading {
+    color: white;
+    font-size: 30px;
+}
+
+.wings-of-fire-book-container {
+    background-color: #e6f6ff;
+    border-radius: 20px;
+
+}
+
+.wings-of-fire-book-container img {
+    height: 200px;
+    width: 180px;
+}
+
+.read-now-book-content {
+    padding: 15px;
+}
+
+.read-now-book-content h1 {
+    font-size: 25px;
+}
+
+.read-now-book-content p {
+    font-size: 14px;
+    color: #9aa5b1;
+}
+
+.recommended-books-heading {
+    color: white;
+    font-size: 25px;
+    padding-top: 15px;
+    color: #e4e7eb;
+
+}
+
+.recommended-books-container img {
+    height: 170px;
+    width: 120px;
+}
+
+.recommended-books-content {
+    padding: 15px;
+    color: white;
+}
+
+.recommended-books-content h1 {
+    font-size: 22px;
+    color: #e4e7eb;
+}
+
+.recommended-books-content p {
+    color: #9aa5b1;
+    font-size: 14px;
+}
+
+
+
+.popular-books-detailed-page-container {
+    color: white;
+    background-color: #1b1b1b;
+    padding: 20px;
+}
+
+.book-top-image-container img {
+    height: 300px;
+    width: 190px;
+
+}
+
+.book-top-image-container h1 {
+    font-size: 25px;
+    padding-top: 10px;
+}
+
+.book-top-image-container p {
+    font-size: 14px;
+    color: #9aa5b1;
+}
+
+.book-details-main-content {
+    color: #9aa5b1;
+}
+
+.button {
+    margin: 3px;
+}
